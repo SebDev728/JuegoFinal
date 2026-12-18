@@ -140,8 +140,8 @@ export class LevelScene extends Phaser.Scene {
       this.cameras.main.setBounds(3810 - 160, 448 - 240, 320, 240);
       this.brain.Apears()
     } else if (this.brain.isDead) {
-      this.physics.world.setBounds(2500, 0, 1800, 448);
-      this.cameras.main.setBounds(2500, 0, 1800, 448);
+      this.physics.world.setBounds(3000, 0, 1800, 448);
+      this.cameras.main.setBounds(3000, 0, 1800, 448);
     }
   }
 

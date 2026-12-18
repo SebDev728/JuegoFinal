@@ -18,17 +18,16 @@ export default class Background {
     this.scene.physics.world.setBounds(3000, 0, 1800, worldHeight);
     this.scene.cameras.main.setBounds(3000, 0, 1800, worldHeight);
 
-    console.log(worldHeight);
 
     // this.scene.physics.world.setBounds(4388, 0, 300, 240);
     // this.scene.cameras.main.setBounds(4388, 0, 300, 240);
 
 
-    // this.scene.add.image(0, 0, "level1_bg_m2")
-    //   .setOrigin(0, 0)
-    //   .setScale(0.5)
-    //   .setDepth(0)
-    //   .setScrollFactor(0)
+    this.scene.add.image(0, 0, "level1_bg_m2")
+      .setOrigin(0, 0)
+      .setScale(0.5)
+      .setDepth(0)
+      .setScrollFactor(0)
 
     this.platforms = this.scene.physics.add.staticGroup();
     // Capa visual de tiles y rectángulos de colisión sin costuras

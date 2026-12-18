@@ -67,13 +67,13 @@ export class BootScene extends Phaser.Scene {
     l.spritesheet("slash", "/sprites/effects/slash.png", { frameWidth: 50, frameHeight: 65 });
 
     //backgrounds
-    l.image("road", "/backgrounds/Contra_HC_road_only.png");
+    // l.image("road", "/backgrounds/Contra_HC_road_only.png");
 
     //this.load.image("plains", "https://www.shutterstock.com/image-photo/new-york-city-panorama-sunrise-260nw-606199205.jpg")
     // l.image("plains", "https://thumbs.dreamstime.com/b/black-white-panoramic-picture-chicago-city-skyline-nig-reflection-lake-michigan-night-81935936.jpg")
 
     //scenary 
-    l.image("building", "/scenery/bulding.png");
+    // l.image("building", "/scenery/bulding.png");
 
     l.spritesheet("mole", "/sprites/enemies/mole-guardian.png", { frameWidth: 64, frameHeight: 114 })
 
